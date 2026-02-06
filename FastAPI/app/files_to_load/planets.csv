@@ -1,0 +1,12 @@
+id,name,description,distance_from_sun_in_gigameters,diameter_in_gigameters,mass_relative_to_earth,moons,collectable_data
+1,Mercury,The smallest planet and closest to the sun with extreme temperature variations,57.9,0.0048,0.055,0,5
+2,Venus,The hottest planet with a thick toxic atmosphere and retrograde rotation,108.2,0.0121,0.815,0,15
+3,Earth,"Our home planet, the only known planet with life and liquid water on surface",149.6,0.0127,1.000,1,1
+4,Mars,The red planet known for its massive volcanoes and canyons,227.9,0.0068,0.107,2,25
+5,Jupiter,The largest planet with a Great Red Spot storm and strong magnetic field,778.5,0.1398,317.8,95,50
+6,Saturn,Famous for its spectacular ring system and beautiful appearance,1434.0,0.1165,95.2,146,45
+7,Uranus,An ice giant that rotates on its side with a faint ring system,2873.0,0.0507,14.5,27,40
+8,Neptune,The windiest planet with supersonic wind speeds and a deep blue color,4495.0,0.0492,17.1,14,40
+9,Pluto,A dwarf planet with a highly elliptical orbit and a frozen surface of ice and rock,5906.0,0.0024,0.00218,5,20
+10,Planet X,A hypothetical distant planet beyond Neptune with unknown properties,10000.0,0.0200,5.0,2,60
+,,,,,,,
